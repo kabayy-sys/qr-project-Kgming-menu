@@ -1,10 +1,10 @@
 {
-  "name": "K Gaming Menu",
+  "name": "K Gaming x Cafe",
   "short_name": "K Gaming",
   "start_url": "/admin/menu",
   "display": "standalone",
-  "background_color": "#0F1226",
-  "theme_color": "#0F1226",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1EA89C",
   "icons": [
     {
       "src": "/icon.png",

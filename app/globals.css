@@ -3,34 +3,27 @@
 @tailwind utilities;
 
 :root {
-  --bg: #F6F7FB;
-  --surface: #fff;
-  --ink: #151832;
-  --muted: #6B7090;
-  --blue: #2F4BFF;
-  --on-blue: #fff;
-  --line: #E3E6F0;
-  --sold: #B8BCD0;
-  --danger: #D8344A;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0F1226;
-    --surface: #181C38;
-    --ink: #EDEFFC;
-    --muted: #9AA0C4;
-    --blue: #7A8CFF;
-    --on-blue: #0F1226;
-    --line: #262B50;
-    --sold: #4A5080;
-    --danger: #FF7A8A;
-  }
+  --bg: #F6F9FA;
+  --surface: #FFFFFF;
+  --thumb: #EEF4F5;
+  --ink: #1E2438;
+  --muted: #646F84;
+  --accent: #1EA89C;
+  --accent-hover: #178E84;
+  --on-accent: #FFFFFF;
+  --pink: #E6007E;
+  --pink-hover: #C8006D;
+  --yellow: #F4B400;
+  --navy: #26316D;
+  --line: #E2E8EE;
+  --sold: #9AA3B2;
+  --danger: #DC2626;
 }
 
 body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: "DM Sans", system-ui, sans-serif;
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
